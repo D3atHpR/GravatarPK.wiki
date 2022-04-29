@@ -2,7 +2,7 @@
 
 ### Add Package
 ```
-dotnet add package GracatarPK
+dotnet add package GravatarPK
 ```
 
 ### Code
